@@ -1,0 +1,6 @@
+{
+  "name": "Career Value Transformer",
+  "description": "Ứng dụng chuyển hóa giá trị nghề nghiệp và rèn luyện phỏng vấn cho sinh viên - Đồ án môn Design Thinking",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
